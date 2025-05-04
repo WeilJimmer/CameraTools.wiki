@@ -1,4 +1,3 @@
-# Field of View Calculation Verification Test
 This document presents the results of a verification test comparing the theoretical calculations of field of view (FOV) with actual photographs taken with various focal lengths.
 
 # Test Setup
