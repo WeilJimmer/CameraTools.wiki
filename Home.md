@@ -29,9 +29,9 @@ Whether you're switching between camera systems, planning a shoot, or simply exp
 
 ## Explore In-Depth Topics
 
-- [35mm Equivalent Focal Length](https://github.com/WeilJimmer/LensAngleViewCalculator/wiki/35mm-Equivalent-Focal-Length) - Understand the standardized reference system for comparing lenses
-- [Field of View Calculations](https://github.com/WeilJimmer/LensAngleViewCalculator/wiki/Field-of-View-Calculations) - Learn about the mathematical formulas and optical principles
-- [The "1-inch" Sensor Misconception](https://github.com/WeilJimmer/LensAngleViewCalculator/wiki/The-1‐inch-Sensor-Misconception) - Discover why sensor naming conventions can be misleading
+- [35mm Equivalent Focal Length](35mm-Equivalent-Focal-Length) - Understand the standardized reference system for comparing lenses
+- [Field of View Calculations](Field-of-View-Calculations) - Learn about the mathematical formulas and optical principles
+- [The "1-inch" Sensor Misconception](The-1‐inch-Sensor-Misconception) - Discover why sensor naming conventions can be misleading
 
 ## Designed For
 
