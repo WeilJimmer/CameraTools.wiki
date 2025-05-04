@@ -29,9 +29,10 @@ Whether you're switching between camera systems, planning a shoot, or simply exp
 
 ## Explore In-Depth Topics
 
+- [The "1-inch" Sensor Misconception](The-1‐inch-Sensor-Misconception) - Discover why sensor naming conventions can be misleading
 - [35mm Equivalent Focal Length](35mm-Equivalent-Focal-Length) - Understand the standardized reference system for comparing lenses
 - [Field of View Calculations](Field-of-View-Calculations) - Learn about the mathematical formulas and optical principles
-- [The "1-inch" Sensor Misconception](The-1‐inch-Sensor-Misconception) - Discover why sensor naming conventions can be misleading
+- [Field of View Calculations Verification Test](Field-of-View-Calculation-Verification-Test) - a verification test comparing the theoretical calculations of FOV with actual photographs.
 
 ## Designed For
 
