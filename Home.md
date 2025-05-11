@@ -46,4 +46,8 @@ Whether you're switching between camera systems, planning a shoot, or simply exp
 
 This calculator uses precise trigonometric formulas rather than approximations, accounting for the actual angular geometry of optics. All calculations happen in real-time on your device with no data sent to remote servers.
 
-**[Get Started with the online free Calculator →](https://lens-angle.weil.app.wbftw.org/angle.htm)**
+Get Started with the online free Calculator →
+
+**[ FOV Calculator ](https://camera-tools.weil.app.wbftw.org/angle.htm)**
+
+**[ Light Calculator ](https://camera-tools.weil.app.wbftw.org/light.htm)**
